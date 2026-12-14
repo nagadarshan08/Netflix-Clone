@@ -1,12 +1,62 @@
-# React + Vite
+# 🎬 Netflix Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Netflix-inspired movie browsing application built using **React.js, JavaScript, and Vite**. The application integrates the TMDB API to fetch and display movie information.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Browse movie information.
+- Fetch movie data using the TMDB API.
+- Navigate between application pages using React Router.
+- Responsive and interactive user interface.
+- Reusable React components.
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- TMDB API
+- React Router
+
+## ⚙️ Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/nagadarshan08/Netflix-Clone.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Netflix-Clone
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🔑 API Configuration
+
+This project uses the TMDB API.
+
+Create an account at [TMDB](https://www.themoviedb.org/) to obtain an API key. Configure it according to the API configuration used in this project.
+
+## 👨‍💻 Developer
+
+**Nagadarshan R C**
+
+- GitHub: [nagadarshan08](https://github.com/nagadarshan08)
+- LinkedIn: [Nagadarshan R C](https://www.linkedin.com/in/nagadarshanrc/)
